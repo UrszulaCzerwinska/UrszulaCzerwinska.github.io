@@ -65,6 +65,19 @@ background-image: ab_bg.png
             margin: 0% 10% 7% 7%;
           }
 
+          h2.role-title {
+            font-size: 15px;
+            letter-spacing: 0.17em;
+            line-height: 1.8em;
+          }
+
+          @media (max-width: 736px) {
+            h2.role-title {
+              font-size: 13px;
+              letter-spacing: 0.12em;
+            }
+          }
+
           .hideextra {
             white-space: nowrap;
             overflow: hidden;
@@ -82,7 +95,7 @@ background-image: ab_bg.png
         <h1>Urszula Czerwinska</h1>
       </font>
       </p>
-      <h2>Senior Research Engineer, Computer Vision &amp; Generative AI, PhD</h2>
+      <h2 class="role-title">Senior Research Engineer<br>Computer Vision &amp; Generative AI, PhD</h2>
 
       <div id="webaddress">
         <a href="mailto:urszula.czerwinska@cri-paris.org">urszula.czerwinska@cri-paris.org</a>
@@ -146,7 +159,7 @@ background-image: ab_bg.png
           target="_blank"><strong>Clipdrop</strong></a> and the Jasper image
         API. I lead the research on <strong>background removal</strong>
         (cutting out the subject of a photo, also called image matting), the
-        most-used endpoint of the image API, which serves millions of requests
+        most-used endpoint of our image APIs, which serve millions of requests
         per month. The current version uses a new ViT-based backbone and a
         redesigned refinement stage, and predicts alpha mattes at up to
         <strong>4K</strong> resolution. Its usage grew by roughly 80% in six
