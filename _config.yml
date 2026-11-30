@@ -5,10 +5,10 @@ tagline: A blog about Data Science, Machine Learning, Deep Learning, Artificial 
 owner:
   name: Urszula Czerwinska # or company name
   email: urszula.czerwinska@cri-paris.com
-  url: http://urszulaczerwinska.github.io
+  url: https://urszulaczerwinska.github.io
 first_published: 2016
 baseurl: ""
-url: "http://urszulaczerwinska.github.io" # the base hostname & protocol for your site
+url: "https://urszulaczerwinska.github.io" # the base hostname & protocol for your site
 
 # on landing page
 # - set the greeting only if you want to display the first green section

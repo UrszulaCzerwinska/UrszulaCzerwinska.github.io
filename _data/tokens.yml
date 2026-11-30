@@ -2,8 +2,8 @@
 
 # If you want to use Google analytics to monitor your site traffic,
 # register your site https://www.google.com/analytics/standard/
-google-analytics: UA-77911349-1
-#google-analytics: G-FHFCL9KQ5D
+# Analytics: GA4 (G-FHFCL9KQ5D) is configured directly in _includes/scripts.html.
+# The old Universal Analytics property (UA-) stopped collecting data in July 2023.
 # Specify your mail form action, whether it be cgiemail, PHP, whatever
 #mailaction: <url>
 
