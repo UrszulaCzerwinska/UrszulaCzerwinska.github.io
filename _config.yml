@@ -13,8 +13,8 @@ url: "https://urszulaczerwinska.github.io" # the base hostname & protocol for yo
 # on landing page
 # - set the greeting only if you want to display the first green section
 greeting:
-  title: Welcome to My Data Science Journey
-  text: Welcome to my personal blog, where I documented my transition from a PhD in Computational Biology to a thriving career in Data Science. Here, you'll find insights on where to learn data science, how data science and machine learning, artificial intelligence are revolutionizing various fields, and explore whether data science can be self-taught, are data science bootcamps or courses worth it. Discover why data science is important in today's world.
+  title: Welcome to My Journey
+  text: Welcome to my personal website and blog. I started in computational biology, did a PhD at Institut Curie, moved into data science, and today I work as a research engineer on computer vision and generative AI. Here you'll find my projects and the posts I wrote along the way about learning data science, going from academia to industry, and how machine learning and deep learning are changing the way we work.
 # - title for your blog's featured posts
 features-title: Recent posts
 # - displayed at the bottom

@@ -3,8 +3,8 @@ key: 1
 title: About
 permalink: /about/
 options: nolanding
-excerpt: <h1>Expert Deep Learning Engineer in Paris | AI, Data Science, and
-  Industry Solutions</h1>
+excerpt: <h1>Senior Research Engineer in Paris | Computer Vision, Deep Learning
+  and Generative AI</h1>
 background-image: ab_bg.png
 ---
 <!doctype html>
@@ -65,6 +65,19 @@ background-image: ab_bg.png
             margin: 0% 10% 7% 7%;
           }
 
+          h2.role-title {
+            font-size: 15px;
+            letter-spacing: 0.17em;
+            line-height: 1.8em;
+          }
+
+          @media (max-width: 736px) {
+            h2.role-title {
+              font-size: 13px;
+              letter-spacing: 0.12em;
+            }
+          }
+
           .hideextra {
             white-space: nowrap;
             overflow: hidden;
@@ -82,10 +95,10 @@ background-image: ab_bg.png
         <h1>Urszula Czerwinska</h1>
       </font>
       </p>
-      <h2>Senior Deep Learning engineer, Data Scientist, PhD</h2>
+      <h2 class="role-title">Senior Research Engineer<br>Computer Vision &amp; Generative AI, PhD</h2>
 
       <div id="webaddress">
-        <a href="mailto:ulcia.liberte@gmail.com">urszula.czerwinska@cri-paris.org</a>
+        <a href="mailto:urszula.czerwinska@cri-paris.org">urszula.czerwinska@cri-paris.org</a>
         |
         <i class="fa fa-github"></i> <a
           href="https://github.com/urszulaczerwinska">urszulaczerwinska</a>
@@ -126,76 +139,91 @@ background-image: ab_bg.png
       <h2 id="currently">Short Bio</h2>
 
       <p>Born in Poland and having gained diverse educational experiences
-        across France and Singapore,
-        I now proudly call Paris home. My journey, rooted in
-        <strong>bio-mathematics</strong>,
-        culminating in a <strong>Ph.D.</strong>,
-        has equipped me with profound expertise in <strong>complex
-          systems</strong>,
-        <strong>statistics</strong>, and <strong>programming</strong>,
-        particularly in
-        <strong>Python</strong> and <strong>R</strong>. These interdisciplinary
-        experiences
-        have sharpened my ability to excel in bridging the gap between
-        theoretical knowledge
-        and practical application, specially in the realms of <strong>deep
-          learning</strong> and <strong>data science</strong>.
-        </p>
-      <p>As a <strong>Senior Deep Learning Engineer - Data Scientist</strong>
-        at
-        <a href="https://www.adevinta.com"
-          alt="Adevita company is a leader in e-commerce, uses advanced tech such as deep learning to best serve its clients"
-          target="_blank"><strong>Adevinta</strong></a> in Paris, my current
-        focus is
-        on spearheading advancements in <strong>computer vision</strong> and
-        <strong>multimodal AI models</strong>. I lead the strategic development
-        of
-        <strong>foundation models</strong> that drive product innovation and
-        enhance
-        <strong>e-commerce solutions</strong>. My work leverages
-        cutting-edge technologies like <strong>PyTorch</strong>,
-        <strong>TensorFlow</strong>, and
-        <strong>Kubernetes</strong>, where I guide my team to deliver
-        exceptional results.
-        Notably, I’ve improved <strong><a alt="Read how the Cognition team improved the Text in Image service across Adevinta marketplaces using PaddleOCR" href="/works/text-in-image-2-0-improving-ocr-service-with-paddleocr">scene-text extraction</a></strong>
-        capabilities by
-        <strong>33%</strong> and optimized multi-class classification models to
-        increase
-        accuracy by <strong>45%</strong>.
+        across France and Singapore, I now proudly call Paris home. My journey,
+        rooted in <strong>bio-mathematics</strong> and culminating in a
+        <strong>Ph.D.</strong>, gave me a strong foundation in
+        <strong>complex systems</strong>, <strong>statistics</strong> and
+        <strong>programming</strong> (<strong>Python</strong> and
+        <strong>R</strong>), and a habit of bridging theory and practice that I
+        now apply to <strong>deep learning</strong> and
+        <strong>computer vision</strong>.
         </p>
 
-      <p>My role at Adevinta also encompasses leadership beyond technical
-        accomplishments.
-        As the head of the
-        <strong>Adevinta ML Guild</strong>, I facilitate paper reading sessions
-        and am actively involved in recruiting a Ph.D.
-        expert to further strengthen our team. This position allows me to
-        nurture a <strong>culture of continuous learning and
-          innovation</strong>, a pursuit I am deeply passionate about.
+      <p>I am a <strong>Senior Research Engineer</strong> at
+        <a href="https://www.jasper.ai"
+          alt="Jasper is a generative AI platform for enterprise marketing"
+          target="_blank"><strong>Jasper</strong></a>, a generative-AI platform
+        for enterprise marketing, in the Image Research team behind
+        <a href="https://clipdrop.co"
+          alt="Clipdrop, image editing apps and API by Jasper"
+          target="_blank"><strong>Clipdrop</strong></a> and the Jasper image
+        API. I lead the research on <strong>background removal</strong>
+        (cutting out the subject of a photo, also called image matting), the
+        most-used endpoint of our image APIs, which serve millions of requests
+        per month. The current version uses a new ViT-based backbone and a
+        redesigned refinement stage, and predicts alpha mattes at up to
+        <strong>4K</strong> resolution. Its usage grew by roughly 80% in six
+        months.
         </p>
-      <p>Before my role at Adevinta, I served as a <strong><a href="/works/ner_cc"
+
+      <p>Beyond the model itself, I care about <strong>data quality</strong>
+        and <strong>evaluation</strong>: curating training data and finding
+        leakage in it, designing benchmarks, and testing whether
+        <strong>vision-language models</strong> can replace costly human
+        preference studies. I also explore <strong>diffusion</strong> and
+        <strong>flow-matching</strong> models for image editing, and I
+        co-authored <a href="https://gojasper.github.io/monet/"
+          alt="MONET, an open dataset of 105 million image-text pairs for training text-to-image models"
+          target="_blank"><strong>MONET</strong></a>, an open dataset of 105M
+        image-text pairs for training text-to-image models, accepted at
+        <strong>NeurIPS 2026</strong>.
+        </p>
+
+      <p>Before Jasper, I spent three years at
+        <a href="https://www.adevinta.com"
+          alt="Adevinta is a European group of online marketplaces that includes Leboncoin"
+          target="_blank"><strong>Adevinta</strong></a>, a group of online
+        marketplaces that includes <a href="https://www.leboncoin.fr"
+          alt="Leboncoin, France's largest classifieds site"
+          target="_blank"><strong>Leboncoin</strong></a>, France's largest
+        classifieds site. In the group's central AI team I designed and prototyped tens of
+        <strong>computer vision</strong> models for 15+ marketplaces, at over a
+        billion requests per month. I also built embedding pipelines used by 5
+        data science teams, rebuilt the
+        <strong><a alt="Read how the Cognition team improved the Text in Image service across Adevinta marketplaces using PaddleOCR" href="/works/text-in-image-2-0-improving-ocr-service-with-paddleocr">scene-text recognition service</a></strong>
+        (+33% accuracy), and led the international <strong>ML Guild</strong>
+        (100+ members). I wrote the first-author paper
+        <a href="https://arxiv.org/abs/2504.07567"
+          alt="Benchmarking Image Embeddings for E-Commerce, FTC 2025"
+          target="_blank"><strong>Benchmarking Image Embeddings for
+          E-Commerce</strong></a> (FTC 2025). When the central AI teams were
+        dissolved and my team moved to <a href="https://www.leboncoin.fr"
+          target="_blank"><strong>Leboncoin</strong></a>, I led a
+        <strong>generative AI</strong> feature that writes
+        an ad description from the seller's title and photos, now live for cars
+        and electronics.
+        </p>
+
+      <p>Before that, I was a <strong><a href="/works/ner_cc"
         alt="Named Entity Recognition (NER) tool by Cour de Cassation, building NER, NLP deep learning applications for French Supreme Court."
-        target="_blank">Senior Data
-        Scientist and NLP
+        target="_blank">Senior NLP
         Engineer</a></strong> at the <a href="https://www.courdecassation.fr"
           alt="Cour de Cassation is French institution that used deep learning to anonymise justice documents"
           target="_blank"><strong>French Supreme Court</strong></a>, where I
         developed <strong>language models</strong> and <strong><a alt="The Court of Cassation turns to AI to identify case law discrepancies" href="https://www.actuia.com/english/the-court-of-cassation-turns-to-ai-to-identify-case-law-discrepancies/">named entity
-          recognition systems</a></strong>. These innovations automated the
-          anonymization of
-          judicial documents, boosting productivity by <strong>45%</strong>. My
-          role required close collaboration with
+          recognition systems</a></strong> that automated the anonymization of
+          judicial documents, boosting productivity by <strong>45%</strong>. The
+          role meant close collaboration with
           <a  alt="Complex Labelling and Similarity Prediction in Legal
           Texts: Automatic Analysis of France’s Court of
-          Cassation Rulings" href="https://inria.hal.science/hal-03663110/file/LREC_2022___CCass_Inria-camera-ready.pdf">academia</a>, <a alt="The Court’s lawyers called on scientific experts in artificial intelligence to tackle the sensitive issue of divergent jurisprudence." href="https://www.inria.fr/en/law-discrepancies-artificial-intelligence">public institutions</a>, and the <strong>European
-            Commission</strong> was a
-          significant part of this role, underscoring my ability to integrate
-          research
-          with practical solutions.</p>
+          Cassation Rulings" href="https://inria.hal.science/hal-03663110/file/LREC_2022___CCass_Inria-camera-ready.pdf">academia</a>,
+          <a alt="The Court’s lawyers called on scientific experts in artificial intelligence to tackle the sensitive issue of divergent jurisprudence." href="https://www.inria.fr/en/law-discrepancies-artificial-intelligence">public institutions</a>
+          and the <strong>European Commission</strong>. Earlier, I did
+          consulting in explainable AI and NLP for banking and pharma clients.</p>
 
       <p>I am also an advocate for <strong>diversity in tech</strong>.
         My previous role as an ambassador for the <a
-          href="http://www.s2ds.org/london.html"
+          href="https://www.s2ds.org/london.html"
           alt="Pivigo is a prgram of transition from PhD to data science roles."
           target="_blank"><strong>Pivigo Data
             Science hub</strong></a> and my involvement with the <strong>Women
@@ -208,20 +236,17 @@ background-image: ab_bg.png
           interpretability</strong> to <a
           href="https://www.springer.com/gp/book/9783030883881"
           alt="Data science in Tourism book shows application of algorithms in industry, such as deep learning or more standard methods."
-          target="_blank"><strong>Applied Data Science in Tourism</strong></a>
-        a Data Science book and
-        have shared my work at various international conferences and through
+          target="_blank"><strong>Applied Data Science in Tourism</strong></a>,
+        a data science book, and
+        have shared my work at international conferences and through
         publications.</p>
 
-      <p>I’m driven by the opportunity to build impactful <strong>AI
-          models</strong>
-        that <strong>solve real-world problems</strong>, foster a culture of
-        continuous learning, and
-        promote the responsible use of AI. You can bump into me while attending
-        some of AI, Deep Learning
-        conferences such as ICCV, ECC, ICR or NeurIPS. Let’s connect to explore
-        how we can collaborate to drive innovation
-        and harness the power of AI to achieve transformative results. </p>
+      <p>I care most about research that ships and is measured by real usage,
+        and about the gap between a good benchmark score and a model people
+        actually rely on. I share what I learn through reading groups, talks
+        and writing. You can find me at AI and computer vision conferences
+        such as ICCV, ECCV, ICLR or NeurIPS, and I am always happy to talk
+        about image models, evaluation or data quality.</p>
       <br><br>
       <!-- Compétences -->
       <div class="grid_8 competences">
@@ -237,7 +262,7 @@ background-image: ab_bg.png
           <li data-skills="70">Computer Vision<span style="width: 70%;"></span>
           </li>
           <li data-skills="60">NLP<span style="width: 60%;"></span></li>
-          <li data-skills="45">Diffusion Models<span style="width: 45%;"></span></li>
+          <li data-skills="45">Diffusion &amp; Flow Matching<span style="width: 45%;"></span></li>
           <li data-skills="40">LLMs<span style="width: 40%;"></span></li>
           <li data-skills="70">Statistics<span style="width: 70%;"></span></li>
           <li data-skills="80">Python<span style="width: 80%;"></span></li>
@@ -367,7 +392,7 @@ background-image: ab_bg.png
                       alt="Tensor flow google certificate for deeplearning applied to industry"
                       target="_blank">TensorFlow Developer
                       Certificate</a></strong> </td>
-                <td>Certified through external exam by Google on deeplearnig
+                <td>Certified through external exam by Google on deep learning
                   library Tensorflow</td>
               </tr>
               <tr>
@@ -445,7 +470,7 @@ background-image: ab_bg.png
               <td class="hideextra">
                 <font color=#33a4c9>2017</font>
               </td>
-              <td><strong>Distruptive technologies and public policy</strong>
+              <td><strong>Disruptive technologies and public policy</strong>
               </td>
               <td>SciencesPo certified course, final grade: 17.5/20</td>
               </tr>
@@ -522,7 +547,12 @@ background-image: ab_bg.png
       </br>
       <h2 id="academic">Academic</h2>
 
-      <p> For <strong>publications</strong> see <a
+      <p> Recent: <a href="https://gojasper.github.io/monet/" target="_blank"><strong>MONET</strong></a>,
+        an open text-to-image dataset (NeurIPS 2026), and
+        <a href="https://arxiv.org/abs/2504.07567" target="_blank"><strong>Benchmarking Image Embeddings for
+        E-Commerce</strong></a> (FTC 2025, first author).
+      </p>
+      <p> For <strong>all publications</strong> see <a
           href="https://orcid.org/0000-0002-5244-0708">my orcid profile</a>,
         for<strong> posters</strong>,<strong> science awards</strong> and
         <strong>talks</strong> please see my <a target="_blank"
@@ -534,7 +564,7 @@ background-image: ab_bg.png
       <div>
         <i class="icon fa fa-star fa-5x fa-pull-left style5" aria-hidden="true"></i>
         </br>
-        <h2 id="hobbies">Intrests</h2>
+        <h2 id="hobbies">Interests</h2>
         </br>
         <ul class="fa-ul">
           <li><i class="fa-li fa fa-map fa-1x"></i>Travels</li>

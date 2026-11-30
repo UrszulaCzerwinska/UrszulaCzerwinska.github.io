@@ -23,7 +23,11 @@ layout: default
 %}{%      assign sorted_list = sorted_list | sort: 'date'
 %}{%    endif
 %}{%  endunless
-%}{%  if sorted_list and (site.navlinks == 'top' or site.navlinks == 'both')
+%}{%  assign nav_top = false
+%}{%  if site.navlinks == 'top' or site.navlinks == 'both'
+%}{%    assign nav_top = true
+%}{%  endif
+%}{%  if sorted_list and nav_top
 %}{%    include fn_sortednav.html posclass='btntop'
 %}{%  endif
 %}{%  unless page.options contains 'minihead' %}
@@ -40,7 +44,11 @@ layout: default
       {{ content }}{%
 
 
-      if sorted_list and (site.navlinks == 'bottom' or site.navlinks == 'both')
+      assign nav_bottom = false
+%}{%  if site.navlinks == 'bottom' or site.navlinks == 'both'
+%}{%    assign nav_bottom = true
+%}{%  endif
+%}{%  if sorted_list and nav_bottom
 %}{%    unless perma
 %}{%      assign perma = '/thoughts/'
 %}{%    endunless
